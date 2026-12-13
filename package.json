@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "esbuild": "^0.25.10",
+    "three": "^0.180.0"
+  },
+  "name": "zayn-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs"
+  }
+}
